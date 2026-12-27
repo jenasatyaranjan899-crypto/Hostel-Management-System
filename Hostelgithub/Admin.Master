@@ -1,0 +1,38 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.Master.cs" Inherits="Hostel_Management.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <style>
+    body { margin:0; font-family:Arial; background:#f4f6fb; }
+    .sidebar { position:fixed; left:0; top:0; width:220px; height:100vh; background:#0f2a5c; color:#fff; padding:25px 18px; box-sizing:border-box; }
+    .sidebar h2 { margin:0 0 30px; font-size:22px; }
+    .sidebar a { display:block; color:#fff; text-decoration:none; padding:12px; border-radius:8px; margin-bottom:8px; }
+    .sidebar a:hover { background:#1e5eff; }
+    .main { margin-left:220px; padding:30px; }
+    .logout { width:100%; padding:11px; margin-top:25px; background:#fff; color:#0f2a5c; border:none; border-radius:8px; cursor:pointer; font-weight:bold; }
+</style>
+
+<div class="sidebar">
+    <h2>Hostel Admin</h2>
+    <a href="Dashboard.aspx">Dashboard</a>
+    <a href="Rooms.aspx">Rooms</a>
+    <a href="AddStudent.aspx">Add Student</a>
+    <a href="ViewStudents.aspx">View Students</a>
+    <a href="Fees.aspx">Fees</a>
+    <asp:Button ID="btnLogout" runat="server" Text="Logout" CssClass="logout" OnClick="btnLogout_Click1" />
+</div>
+
+<div class="main">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+</div>
+    </form>
+</body>
+</html>
