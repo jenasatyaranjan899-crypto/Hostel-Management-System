@@ -42,5 +42,5 @@ A hostel management web application built with **ASP.NET Web Forms, C#, ADO.NET 
 
 **Satya Ranjan Jena**
 - GitHub: https://github.com/jenasatyaranjan899-crypto
-- LinkedIn: https://www.linkedin.com/in/satya-ranjan
+- LinkedIn: https://www.linkedin.com/in/satya-ranjan-j1
 - Portfolio: https://jenasatyaranjan899-crypto.github.io/satya-portfolio/
